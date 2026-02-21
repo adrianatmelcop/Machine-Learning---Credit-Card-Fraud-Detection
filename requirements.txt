@@ -1,0 +1,19 @@
+# Ambiente de Execução Sugerido:
+Google Colab
+
+# Bibliotecas Base e Manipulação de Dados
+pandas==2.2.2
+numpy==2.0.2
+
+# Visualização de Dados
+matplotlib==3.10.0
+seaborn==0.13.2
+
+# Machine Learning e Modelagem
+scikit-learn==1.6.1
+xgboost==3.2.0
+imbalanced-learn==0.14.1
+optuna==4.7.0
+
+# Utilitários
+joblib==1.5.3
